@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Hero typing animation.
     const typingText = document.getElementById('typing-text');
     if (typingText) {
-        const roles = ['Software Developer', 'Problem Solver', 'Web Developer', 'Technology Enthusiast'];
+        const roles = ['Software Developer', 'Problem Solver', 'Full Stack Developer', 'Technology Enthusiast'];
         let roleIndex = 0;
         let charIndex = 0;
         let deleting = false;
